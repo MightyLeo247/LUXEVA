@@ -1,0 +1,4 @@
+.section {
+padding: var(--spacing-lg) 0;
+width: 100%;
+}

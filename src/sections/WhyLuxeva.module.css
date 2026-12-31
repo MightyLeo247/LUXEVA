@@ -1,0 +1,51 @@
+.header {
+text-align: center;
+margin-bottom: var(--spacing-lg);
+}
+
+.title {
+font-size: 2rem;
+margin-bottom: var(--spacing-xs);
+}
+
+.subtitle {
+color: var(--color-soft-grey);
+}
+
+.grid {
+display: grid;
+grid-template-columns: 1fr;
+gap: var(--spacing-lg);
+}
+
+.pillar {
+text-align: center;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 1rem;
+}
+
+.number {
+font-family: var(--font-heading);
+font-size: 3rem;
+color: var(--color-dark-grey);
+line-height: 1;
+}
+
+.pillarTitle {
+font-size: 1.25rem;
+color: var(--color-white);
+}
+
+.pillarText {
+color: var(--color-soft-grey);
+font-size: 0.875rem;
+max-width: 300px;
+}
+
+@media (min-width: 768px) {
+.grid {
+grid-template-columns: repeat(3, 1fr);
+}
+}

@@ -1,0 +1,115 @@
+
+.shopHeader {
+margin-bottom: var(--spacing-lg);
+border-bottom: 1px solid var(--color-dark-grey);
+padding-bottom: var(--spacing-md);
+}
+
+.title {
+font-size: clamp(2.5rem, 6vw, 4rem);
+color: var(--color-white);
+margin-bottom: var(--spacing-xs);
+}
+
+.intro {
+color: var(--color-soft-grey);
+font-size: 1rem;
+margin-bottom: var(--spacing-sm);
+max-width: 600px;
+}
+
+.meta {
+color: var(--color-lime);
+font-size: 0.875rem;
+font-weight: 600;
+letter-spacing: 0.05em;
+text-transform: uppercase;
+}
+
+.controls {
+display: flex;
+flex-direction: column;
+gap: var(--spacing-md);
+margin-bottom: var(--spacing-lg);
+}
+
+@media (min-width: 768px) {
+.controls {
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+}
+}
+
+.filters {
+display: flex;
+gap: var(--spacing-xs);
+flex-wrap: wrap;
+}
+
+.filterBtn {
+background-color: transparent;
+border: 1px solid var(--color-dark-grey);
+color: var(--color-soft-grey);
+padding: 0.5rem 1rem;
+font-size: 0.875rem;
+font-weight: 500;
+text-transform: uppercase;
+letter-spacing: 0.05em;
+transition: all 0.2s ease;
+}
+
+.filterBtn:hover {
+border-color: var(--color-soft-grey);
+color: var(--color-white);
+}
+
+.filterBtn.active {
+background-color: var(--color-white);
+color: var(--color-black);
+border-color: var(--color-white);
+}
+
+.sortSelect {
+background-color: var(--color-black);
+color: var(--color-white);
+border: 1px solid var(--color-dark-grey);
+padding: 0.5rem 1rem;
+font-family: var(--font-primary);
+font-size: 0.875rem;
+text-transform: uppercase;
+letter-spacing: 0.05em;
+cursor: pointer;
+outline: none;
+min-width: 200px;
+}
+
+.sortSelect:focus-visible {
+border-color: var(--color-lime);
+}
+
+.grid {
+display: grid;
+grid-template-columns: 1fr;
+gap: var(--spacing-md);
+}
+
+@media (min-width: 500px) {
+.grid {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (min-width: 900px) {
+.grid {
+grid-template-columns: repeat(3, 1fr);
+}
+}
+
+.noResults {
+text-align: center;
+padding: var(--spacing-xl) 0;
+color: var(--color-soft-grey);
+font-size: 1.125rem;
+border: 1px dashed var(--color-dark-grey);
+}

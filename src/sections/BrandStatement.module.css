@@ -1,0 +1,25 @@
+.statement {
+background-color: var(--color-lime);
+color: var(--color-black);
+text-align: center;
+padding: var(--spacing-xl) var(--spacing-sm);
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+gap: var(--spacing-sm);
+}
+
+.title {
+font-size: clamp(2rem, 5vw, 4rem);
+line-height: 1.1;
+max-width: 800px;
+}
+
+.subtitle {
+font-family: var(--font-primary);
+font-weight: 500;
+font-size: 1.125rem;
+max-width: 500px;
+}
+

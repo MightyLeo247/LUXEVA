@@ -1,0 +1,12 @@
+.topBar {
+background-color: var(--color-lime);
+color: var(--color-black);
+text-align: center;
+padding: var(--spacing-xs) 0;
+font-size: 0.75rem;
+font-weight: 600;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+}
+
+
